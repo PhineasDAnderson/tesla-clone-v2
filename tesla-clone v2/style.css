@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Body font to ensure text looks consistent across different devices*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*Navigation Bar*/
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: fixed; /*Remains at the top*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border-bottom: 1px solid #eaeaea;
+    z-index: 1000;
+}
+
+/*Tesla logo*/
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+/* Nav links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: red; 
+}
+/*hide the checkbox*/
+#menu-toggle {
+   display: none; 
+}
+
+/*hamburger icon hidden on desktop*/
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/*mobile styles*/
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 60px; /*below nav bar*/
+        right: 0;
+        width: 200px;
+        padding: 10px;
+        border: 1px solid #eaeaea;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .btn {
+        width: 90%;
+        margin: 10px 0;
+    }
+}
+
+/*when checkbox is checked, shows menu*/
+#menu-toggle:checked + .hamburger + .nav-links {
+    display: flex;
+}
+/*Hero Sections*/
+.hero {
+    height: 100vh; /*for full screen height*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    position: relative;
+}
+
+/*background car images*/
+.model-y {
+    background: url("https://tesla-cdn/thron.com/delivery/public/image/tesla/0b8b7f6f-ModelY.jpg") no-repeat center center/cover;
+}
+
+.model-3 {
+     background: url("https://tesla-cdn/thron.com/delivery/public/image/tesla/Model3.jpg") no-repeat center center/cover;
+
+    }
+
+.cybertruck {
+    background: url("https://tesla-cdn/thron.com/delivery/public/image/tesla/Cybertruck.jpg") no-repeat center center/cover;
+
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 0 10px;
+    background: rgba(255, 255, 255, 0.85);
+    color: #171a20; /*tesla dark gray*/
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background:#171a20;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+/*Stored the images locally. This way CSS references them directly ensuring they
+always load and makes the project portable and professional*/
+.model-y {
+    background: url("assets/model-y.jpg") no-repeat center center/cover;
+}
+
+.model-3 {
+    background: url("assets/model-3.jpg") no-repeat center center/cover;
+}
+
+.cybertruck {
+    background: url("assets/cybertruck.jpg") no-repeat center center/cover;
+}
+
+footer {
+    text-align: center;
+    padding:20px;
+    font-size: 12px;
+    color: #5c5e62;
+}
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.footer-links a {
+    text-decoration: none;
+    color: #5c5e62;
+}
+
+.footer-links a:hover {
+    color: black;
+}
